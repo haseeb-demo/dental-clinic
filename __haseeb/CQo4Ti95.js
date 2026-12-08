@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ft as e,Lt as t,On as n,P as r,Rt as i,Yt as a,cn as o,d as s,in as c}from"#entry";import{t as l}from"./DunTPGCx.js";var u={__name:`UIcon`,props:{name:{type:null,required:!0},mode:{type:String,required:!1},size:{type:[String,Number],required:!1},customize:{type:[Function,Boolean,null],required:!1}},setup(u){let d=u,f=r(e(()=>({mode:d.mode,size:d.size,customize:d.customize})));return(e,r)=>typeof u.name==`string`?(c(),t(n(l),a({key:0,name:u.name},n(f)),null,16,[`name`])):n(s)(u.name)?i(``,!0):(c(),t(o(u.name),{key:1}))}};export{u as t};
